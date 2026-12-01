@@ -101,9 +101,14 @@ management baru tanpa diminta.
 
 ## Video promo
 
-Konsep, preferensi gaya, storyboard, pipeline, audio, dan metadata YouTube video promo
-ada di `docs/video-promo/` (mulai dari `README.md` dan `PREFERENSI.md`). Kode & aset di
-`store/video/`. Baca folder itu dulu sebelum mengerjakan permintaan video.
+Repo ini **tidak menyimpan file video** (kode render, SFX, voice-over, MP4). Semuanya ada di
+plugin Claude organisasi: repo GitLab `nexadream-co/nexadream-claude`, plugin
+`nexadream-motion`, skill `promo-video-studio`, project `kalkulator-kpr` (aturan gaya yang
+sudah disetujui ada di `projects/kalkulator-kpr/project.md`). Kerjakan permintaan video lewat
+skill itu, dengan `KALKULATOR_KPR_REPO` menunjuk ke checkout repo ini.
+
+Video membaca screenshot listing di `store/source/shots/`. Posisi animasinya diukur dari
+screenshot itu, jadi kalau screenshot diganti, video perlu diukur ulang di plugin.
 
 ## Perintah
 

@@ -16,6 +16,10 @@
   (pengguna premium bisa langsung kelola langganan di Google Play), dan
   "Versi Aplikasi" menjadi "Cek Update" yang membuka halaman aplikasi di Google
   Play (nomor versi tetap tampil di bawahnya)
+* (Internal) Semua file video promo (kode render, SFX, voice-over, MP4) dan dokumentasinya
+  (`store/video/`, `docs/video-promo/`) dipindah ke plugin Claude organisasi
+  (`nexadream-motion` → `promo-video-studio`, project `kalkulator-kpr`); repo ini tidak lagi
+  menyimpan file video
 * (Internal) Integration test end-to-end di `integration_test/` (33 skenario):
   kalkulator beranda, Advanced (fix & floating, berjenjang), KPR Syariah, riwayat
   simulasi & kuota, bantuan, pengaturan, serta status premium/pulihkan pembelian.
